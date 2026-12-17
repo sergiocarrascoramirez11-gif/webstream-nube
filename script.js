@@ -242,5 +242,5 @@ if ("IntersectionObserver" in window) {
    6. Nota de versión (cambia este texto y haz git push
       para ver el despliegue automático en Vercel)
    ============================================================ */
-const VERSION = "v1";
+const VERSION = "v2";
 document.getElementById("build-note").textContent = "Versión " + VERSION;
