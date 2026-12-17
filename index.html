@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La nube, capa a capa | UT03 DASP</title>
+  <meta name="description" content="Resumen interactivo de la UT03 La Nube (Cloud) de Digitalización Aplicada a los Sectores Productivos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio">WebStream Solutions</a>
+    <nav aria-label="Secciones">
+      <a href="#niveles">Niveles</a>
+      <a href="#modalidades">Modalidades</a>
+      <a href="#ventajas">Ventajas</a>
+      <a href="#sostenibilidad">Sostenibilidad</a>
+      <a href="#quiz">Test</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO: explorador de capas -->
+    <section class="hero" id="inicio">
+      <div class="hero-text">
+        <p class="kicker">UT03 · Digitalización aplicada a los sectores productivos</p>
+        <h1>La nube, capa a capa</h1>
+        <p class="lead">La nube entrega recursos informáticos por internet y solo pagas lo que usas. Pero entre el sensor y el centro de datos hay más capas. Toca una para ver qué hace.</p>
+      </div>
+
+      <div class="altitude" aria-label="Capas de procesamiento, de la más lejana a la más cercana al dato">
+        <div class="layers" role="group">
+          <button class="layer" data-layer="cloud" aria-pressed="true">
+            <span class="layer-name">Cloud</span>
+            <span class="layer-where">Centros de datos</span>
+          </button>
+          <button class="layer" data-layer="fog" aria-pressed="false">
+            <span class="layer-name">Fog</span>
+            <span class="layer-where">Red local</span>
+          </button>
+          <button class="layer" data-layer="edge" aria-pressed="false">
+            <span class="layer-name">Edge</span>
+            <span class="layer-where">Borde de la red</span>
+          </button>
+          <button class="layer" data-layer="mist" aria-pressed="false">
+            <span class="layer-name">Mist</span>
+            <span class="layer-where">Dentro del dispositivo</span>
+          </button>
+        </div>
+        <div class="layer-panel" id="layer-panel" aria-live="polite">
+          <h2 id="layer-title"></h2>
+          <p id="layer-desc"></p>
+          <p class="example"><strong>Ejemplo:</strong> <span id="layer-example"></span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NIVELES -->
+    <section id="niveles" class="block">
+      <h2>Tres niveles de servicio</h2>
+      <p class="section-intro">Cuanto más arriba, menos tienes que gestionar tú.</p>
+
+      <div class="tabs" role="tablist" aria-label="Niveles de la nube">
+        <button role="tab" id="tab-saas" aria-controls="panel-saas" aria-selected="true">SaaS</button>
+        <button role="tab" id="tab-paas" aria-controls="panel-paas" aria-selected="false" tabindex="-1">PaaS</button>
+        <button role="tab" id="tab-iaas" aria-controls="panel-iaas" aria-selected="false" tabindex="-1">IaaS</button>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-saas" aria-labelledby="tab-saas">
+        <h3>Software como servicio</h3>
+        <p>Usas la aplicación ya hecha desde el navegador. Está pensado para el <strong>usuario final</strong> y pide pocos conocimientos técnicos.</p>
+        <p class="tag-line">Correo electrónico, CRM, ERP, herramientas de colaboración. Verbo: <strong>consumir</strong>.</p>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="panel-paas" aria-labelledby="tab-paas" hidden>
+        <h3>Plataforma como servicio</h3>
+        <p>Recibes sistema operativo, herramientas de desarrollo y bases de datos listos para programar. Está dirigido a <strong>desarrolladores</strong>.</p>
+        <p class="tag-line">Desarrollo de aplicaciones, web, streaming. Verbo: <strong>crear</strong>. Aquí encaja Vercel.</p>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="panel-iaas" aria-labelledby="tab-iaas" hidden>
+        <h3>Infraestructura como servicio</h3>
+        <p>Alquilas servidores, almacenamiento, redes y firewalls, y los configuras tú. Está dirigido a <strong>administradores de sistemas</strong>.</p>
+        <p class="tag-line">Caching, networking, seguridad. Verbo: <strong>migrar</strong>.</p>
+      </div>
+    </section>
+
+    <!-- MODALIDADES -->
+    <section id="modalidades" class="block">
+      <h2>Nube pública, privada e híbrida</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col"></th><th scope="col">Pública</th><th scope="col">Privada</th><th scope="col">Híbrida</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Quién la usa</th>
+              <td>Recursos compartidos entre varios inquilinos</td>
+              <td>Dedicada a una sola organización</td>
+              <td>Combina nube pública y privada</td>
+            </tr>
+            <tr>
+              <th scope="row">Punto fuerte</th>
+              <td>Sin inversión inicial y muy escalable</td>
+              <td>Seguridad personalizada y control</td>
+              <td>Distribuye cargas según seguridad, rendimiento y coste</td>
+            </tr>
+            <tr>
+              <th scope="row">Punto débil</th>
+              <td>Control técnico mínimo y costes altos a gran escala</td>
+              <td>Solución costosa y escalabilidad limitada</td>
+              <td>Más complejidad e integración difícil</td>
+            </tr>
+            <tr>
+              <th scope="row">Ideal para</th>
+              <td>Entornos de desarrollo y prueba</td>
+              <td>Industrias reguladas e información delicada</td>
+              <td>Cargas de TI sensibles junto a otras que no lo son</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- VENTAJAS + SIMULADOR -->
+    <section id="ventajas" class="block">
+      <h2>Ventajas y desventajas</h2>
+
+      <div class="two-col">
+        <div>
+          <h3>A favor</h3>
+          <ul class="plain pro">
+            <li>Ahorro de costes: sin comprar infraestructura ni licencias.</li>
+            <li>Pagas por uso, solo los recursos contratados.</li>
+            <li>Almacenamiento prácticamente ilimitado.</li>
+            <li>Equipos de última gama sin comprarlos ni actualizarlos.</li>
+            <li>Soporte 24/7 y resolución rápida de problemas.</li>
+            <li>Actualizaciones automáticas a cargo del proveedor.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>En contra</h3>
+          <ul class="plain con">
+            <li>Poco control sobre la infraestructura: es del proveedor.</li>
+            <li>Riesgo de hackeo si la gestión es deficiente.</li>
+            <li>Dependencia de internet, que falla con cortes eléctricos.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="sim" aria-labelledby="sim-title">
+        <h3 id="sim-title">¿Y si llega 10 veces más tráfico?</h3>
+        <p>El servidor local tiene una capacidad fija (3 unidades). La nube ajusta los recursos a la demanda.</p>
+        <label for="traffic">Tráfico: <output id="traffic-out">1</output>×</label>
+        <input type="range" id="traffic" min="1" max="10" value="1" step="1">
+
+        <div class="bars">
+          <div class="bar-row">
+            <span class="bar-label">Servidor local</span>
+            <div class="bar-track"><div class="bar-fill" id="bar-local"></div></div>
+            <span class="bar-status" id="status-local"></span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">Servicio cloud</span>
+            <div class="bar-track"><div class="bar-fill" id="bar-cloud"></div></div>
+            <span class="bar-status" id="status-cloud"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOSTENIBILIDAD -->
+    <section id="sostenibilidad" class="block">
+      <h2>Una nube más verde</h2>
+      <p class="section-intro">La nube verde reúne prácticas que reducen el consumo de energía y las emisiones de carbono.</p>
+      <ul class="plain eco">
+        <li><strong>Eficiencia energética.</strong> Los centros de datos usan energías renovables (solar, eólica, hidroeléctrica) y baterías, y la IA vigila el uso óptimo de energía.</li>
+        <li><strong>Reciclaje.</strong> Se reutiliza la basura electrónica para reducir el impacto de los metales peligrosos.</li>
+        <li><strong>Menos materiales peligrosos.</strong> Es el tercer objetivo principal de la nube verde.</li>
+        <li><strong>Delegar con IaaS.</strong> La empresa no mantiene su propia sala de servidores, así que baja radicalmente su consumo energético.</li>
+      </ul>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz" class="block">
+      <h2>Comprueba lo que sabes</h2>
+      <div class="quiz" id="quiz-box">
+        <p class="quiz-progress" id="quiz-progress"></p>
+        <h3 id="quiz-question"></h3>
+        <div class="quiz-options" id="quiz-options"></div>
+        <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+        <button class="btn" id="quiz-next" hidden>Siguiente pregunta</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Proyecto de la actividad UT03 (CD3.e) · DASP · Desplegado con Vercel desde GitHub</p>
+    <p id="build-note"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
